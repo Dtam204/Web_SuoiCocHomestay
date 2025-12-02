@@ -1,16 +1,21 @@
-const mysql = require('mysql2');
-require('dotenv').config();
+const mysql = require("mysql2");
+require("dotenv").config();
 
 const db = mysql.createConnection({
-  host: 'localhost',
-  user: process.env.DB_USER,
-  password: process.env.DB_PASS,
-  database: process.env.DB_NAME
+  host: process.env.DB_HOST || "localhost",
+  port: process.env.DB_PORT || 3306,
+  user: process.env.DB_USER || "root",
+  password: process.env.DB_PASS || "",
+  database: process.env.DB_NAME || "suoi_coc_homestay",
 });
 
-db.connect(err => {
-  if (err) console.log('DB connect error:', err);
-  else console.log('MySQL connected!');
+// Test kết nối
+db.connect((err) => {
+  if (err) {
+    console.error("❌ Lỗi kết nối MySQL:", err.message);
+    return;
+  }
+  console.log("✅ Kết nối MySQL thành công!");
 });
 
 module.exports = db;

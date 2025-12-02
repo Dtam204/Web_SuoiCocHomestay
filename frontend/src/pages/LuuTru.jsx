@@ -86,7 +86,7 @@ export default function LuuTru() {
         tr.amenities.view,
       ],
       rooms: [{ name: "Phúc Tân" }, { name: "Phúc Trìu" }],
-      img: "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+      img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
     },
 
     {
@@ -105,7 +105,7 @@ export default function LuuTru() {
         tr.amenities.view,
       ],
       rooms: [{ name: "Tân Cương" }],
-      img: "https://images.unsplash.com/photo-1617196030510-d061ea6a78f7",
+      img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
     },
 
     {
@@ -124,7 +124,7 @@ export default function LuuTru() {
         tr.amenities.view,
       ],
       rooms: [{ name: "Thái Nguyên" }],
-      img: "https://images.unsplash.com/photo-1617196030510-d061ea6a78f7",
+      img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
     },
 
     {
@@ -147,7 +147,7 @@ export default function LuuTru() {
         { name: "Lều 5" },
         { name: "Lều 6" },
       ],
-      img: "https://images.unsplash.com/photo-1627308595229-7830a5c91f9f",
+      img: "https://images.unsplash.com/photo-1611892440504-42a792e24d32",
     },
   ];
 
